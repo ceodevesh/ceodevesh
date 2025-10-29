@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @ceodevesh
-- 👀 I’m interested in ... Java,C,C++,Python. 
+- 👀 I’m interested in ... Data Engineering,Python. 
 - 🌱 I’m currently learning ... Python
 - 💞️ I’m looking to collaborate on ... Learning Anything related to coding 
 - 📫 How to reach me ... deveshreddy2004@gmail.com
